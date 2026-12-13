@@ -1,0 +1,14 @@
+{
+  "description": "Netko \u2014 Magnificent 7 stock-token basket vault for Robinhood Chain. Unaudited, testnet first.",
+  "devDependencies": {
+    "solc": "0.8.28"
+  },
+  "license": "MIT",
+  "name": "netko",
+  "private": true,
+  "scripts": {
+    "compile": "node compile.js",
+    "test": "forge test"
+  },
+  "version": "0.1.0"
+}
